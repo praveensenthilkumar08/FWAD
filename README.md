@@ -399,7 +399,7 @@ Open index.html in the browser (or the published URL). The page shows these sect
 
  © 2026 Spice Garden Restaurant. All rights reserved.   <- dark footer
 
-(Take screenshots of the full page in the desktop view and the mobile view, plus the W3C validator "No errors" result and the published URL.)
+
 
 RESULT
 
